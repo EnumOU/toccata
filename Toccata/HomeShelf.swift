@@ -41,6 +41,7 @@ struct HomeShelf<Item: Identifiable, Destination: View, Tile: View>: View where 
     @State private var isScrolling = false
     @FocusState private var isFocused: Bool
     #if os(macOS)
+    @Environment(\.isFocusEffectEnabled) private var tileFocusEffectsEnabled
     @GestureState private var dragOrigin: Int?
     #endif
 
@@ -81,6 +82,10 @@ struct HomeShelf<Item: Identifiable, Destination: View, Tile: View>: View where 
                     }
                 }
                 .scrollTargetLayout()
+                #if os(macOS)
+                // Keep keyboard focus visible on individual tiles when hiding the shelf ring.
+                .environment(\.isFocusEffectEnabled, tileFocusEffectsEnabled)
+                #endif
             }
             .scrollIndicators(.never, axes: .horizontal)
             .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
@@ -116,6 +121,9 @@ struct HomeShelf<Item: Identifiable, Destination: View, Tile: View>: View where 
             #endif
             .focusable(page.lastStart > 0)
             .focused($isFocused)
+            #if os(macOS)
+            .focusEffectDisabled()
+            #endif
         }
         .onHover { isHovering = $0 }
         .onKeyPress(keys: [.leftArrow, .rightArrow, .pageUp, .pageDown, .home, .end]) { key in
