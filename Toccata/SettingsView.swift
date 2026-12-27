@@ -124,6 +124,7 @@ struct SettingsView: View {
                         Label("Diagnostics", systemImage: "stethoscope")
                     }
                 }
+                EnumSupportSections()
             }
             .formStyle(.grouped)
             .navigationTitle("Settings")

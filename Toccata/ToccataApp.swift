@@ -23,6 +23,9 @@ struct ToccataApp: App {
 
     private var gallery: some View {
         GallerySceneRoot()
+            #if os(iOS)
+            .task { await EnumSupportSections.observeTips() }
+            #endif
             .environment(music)
             .task {
                 await music.restoreAccount()
@@ -66,6 +69,9 @@ struct ToccataApp: App {
             .commands {
                 GalleryWindowCommands(music: music)
                 #if os(macOS)
+                CommandGroup(after: .help) {
+                    Link("Get help", destination: EnumSupport.help)
+                }
                 if let updater {
                     CommandGroup(after: .appInfo) {
                         CheckForUpdatesButton(controller: updater)

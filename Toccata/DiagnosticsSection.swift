@@ -69,6 +69,9 @@ struct DiagnosticsSection: View {
             syncIssuesSection
             redactedLogsSection
             supportAndReleaseNotesSection
+            #if os(macOS)
+            EnumSupportSections(directDownload: MacAppUpdates.controller != nil)
+            #endif
         }
         .sheet(item: $model.reviewAccount) { action in
             NavigationStack {
