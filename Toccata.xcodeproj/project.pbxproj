@@ -1,0 +1,271 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		D30000000000000000000001 /* ToccataUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D30000000000000000000002;
+			buildPhases = (D30000000000000000000003 /* Sources */);
+			buildRules = ();
+			dependencies = (D30000000000000000000004 /* Toccata dependency */);
+			fileSystemSynchronizedGroups = (D30000000000000000000005 /* ToccataUITests */);
+			name = ToccataUITests;
+			productName = ToccataUITests;
+			productReference = D30000000000000000000006 /* ToccataUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D30000000000000000000002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (D30000000000000000000007, D30000000000000000000008);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D30000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D30000000000000000000004 /* Toccata dependency */ = {isa = PBXTargetDependency; target = B10000000000000000000008 /* Toccata */; targetProxy = D30000000000000000000009; };
+		D30000000000000000000005 /* ToccataUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ToccataUITests; sourceTree = "<group>"; };
+		D30000000000000000000006 /* ToccataUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToccataUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D30000000000000000000009 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B10000000000000000000008;
+			remoteInfo = Toccata;
+		};
+		D30000000000000000000007 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.toccata.navigationtests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Toccata;
+			};
+			name = Debug;
+		};
+		D30000000000000000000008 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.example.toccata.navigationtests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Toccata;
+			};
+			name = Release;
+		};
+		C20000000000000000000001 /* ToccataWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C20000000000000000000002;
+			buildPhases = (
+				C20000000000000000000003 /* Sources */,
+				C20000000000000000000004 /* Frameworks */,
+				C20000000000000000000005 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (C20000000000000000000006 /* ToccataWidget */);
+			name = ToccataWidget;
+			packageProductDependencies = (C20000000000000000000007 /* ToccataCore */);
+			productName = ToccataWidget;
+			productReference = C20000000000000000000008 /* ToccataWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C20000000000000000000002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (C20000000000000000000009, C2000000000000000000000A);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C20000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C20000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (C2000000000000000000000B /* ToccataCore in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C20000000000000000000005 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C20000000000000000000006 /* ToccataWidget */ = {isa = PBXFileSystemSynchronizedRootGroup; path = ToccataWidget; sourceTree = "<group>"; };
+		C20000000000000000000007 /* ToccataCore */ = {isa = XCSwiftPackageProductDependency; productName = ToccataCore; };
+		C20000000000000000000008 /* ToccataWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ToccataWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20000000000000000000009 = {isa = XCBuildConfiguration; baseConfigurationReference = C2000000000000000000000C; buildSettings = {}; name = Debug; };
+		C2000000000000000000000A = {isa = XCBuildConfiguration; baseConfigurationReference = C2000000000000000000000C; buildSettings = {}; name = Release; };
+		C2000000000000000000000B /* ToccataCore in Frameworks */ = {isa = PBXBuildFile; productRef = C20000000000000000000007 /* ToccataCore */; };
+		C2000000000000000000000D /* Widget dependency */ = {isa = PBXTargetDependency; target = C20000000000000000000001 /* ToccataWidget */; targetProxy = C2000000000000000000000E; };
+		C2000000000000000000000E = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C20000000000000000000001;
+			remoteInfo = ToccataWidget;
+		};
+		C2000000000000000000000F /* ToccataWidget.appex in Embed App Extensions */ = {
+			isa = PBXBuildFile;
+			fileRef = C20000000000000000000008 /* ToccataWidget.appex */;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };
+		};
+		C20000000000000000000010 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (C2000000000000000000000F /* ToccataWidget.appex in Embed App Extensions */);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2000000000000000000000C /* Widget.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Widget.xcconfig"; sourceTree = "<group>"; };
+		C20000000000000000000011 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Shared.xcconfig"; sourceTree = "<group>"; };
+		C20000000000000000000012 /* macOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "macOS-Info.plist"; sourceTree = "<group>"; };
+		C20000000000000000000013 /* Widget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Widget-Info.plist"; sourceTree = "<group>"; };
+		C20000000000000000000014 /* Toccata.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Toccata.entitlements"; sourceTree = "<group>"; };
+		C20000000000000000000015 /* ToccataWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "ToccataWidget.entitlements"; sourceTree = "<group>"; };
+		B10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = B10000000000000000000002;
+			developmentRegion = en;
+			knownRegions = (en, de, fr, sv, Base);
+			mainGroup = B10000000000000000000003;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (B10000000000000000000007 /* ToccataCore */, B10000000000000000000018 /* Sparkle */);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B10000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (D30000000000000000000001 /* ToccataUITests */, C20000000000000000000001 /* ToccataWidget */, B10000000000000000000008 /* Toccata */);
+		};
+		B10000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000005 /* Toccata */,
+				C20000000000000000000006 /* ToccataWidget */,
+				D30000000000000000000005 /* ToccataUITests */,
+				B10000000000000000000015 /* ToccataCore */,
+				B10000000000000000000016 /* Config */,
+				B10000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B10000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (B10000000000000000000006 /* Toccata.app */,
+				C20000000000000000000008 /* ToccataWidget.appex */,
+				D30000000000000000000006 /* ToccataUITests.xctest */);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000005 /* Toccata */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Toccata;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000006 /* Toccata.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Toccata.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		B10000000000000000000007 /* ToccataCore */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ToccataCore;
+		};
+		B10000000000000000000008 /* Toccata */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10000000000000000000009;
+			buildPhases = (
+				B1000000000000000000000A /* Sources */,
+				B1000000000000000000000B /* Frameworks */,
+				B1000000000000000000000C /* Resources */,
+				C20000000000000000000010 /* Embed App Extensions */,
+			);
+			buildRules = ();
+			dependencies = (C2000000000000000000000D /* Widget dependency */);
+			fileSystemSynchronizedGroups = (B10000000000000000000005 /* Toccata */);
+			name = Toccata;
+			packageProductDependencies = (B1000000000000000000000D /* ToccataCore */, B10000000000000000000019 /* Sparkle */);
+			productName = Toccata;
+			productReference = B10000000000000000000006 /* Toccata.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B1000000000000000000000A /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B1000000000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (B1000000000000000000000E /* ToccataCore in Frameworks */, B1000000000000000000001A /* Sparkle in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B1000000000000000000000C /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B1000000000000000000000D /* ToccataCore */ = {isa = XCSwiftPackageProductDependency; productName = ToccataCore; };
+		B1000000000000000000000E /* ToccataCore in Frameworks */ = {isa = PBXBuildFile; productRef = B1000000000000000000000D /* ToccataCore */; };
+		B10000000000000000000018 /* Sparkle */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {kind = exactVersion; version = 2.11.1; };
+		};
+		B10000000000000000000019 /* Sparkle */ = {isa = XCSwiftPackageProductDependency; package = B10000000000000000000018 /* Sparkle */; productName = Sparkle; };
+		B1000000000000000000001A /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000019 /* Sparkle */; platformFilters = (macos, ); };
+		B10000000000000000000014 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		B10000000000000000000015 /* ToccataCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = ToccataCore; sourceTree = "<group>"; };
+		B10000000000000000000016 /* Config */ = {
+			isa = PBXGroup;
+			children = (B10000000000000000000014 /* App.xcconfig */, B10000000000000000000017 /* iOS-Info.plist */,
+				C2000000000000000000000C /* Widget.xcconfig */,
+				C20000000000000000000011 /* Shared.xcconfig */,
+				C20000000000000000000012 /* macOS-Info.plist */,
+				C20000000000000000000013 /* Widget-Info.plist */,
+				C20000000000000000000014 /* Toccata.entitlements */,
+				C20000000000000000000015 /* ToccataWidget.entitlements */);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000017 /* iOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iOS-Info.plist"; sourceTree = "<group>"; };
+		B10000000000000000000002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (B10000000000000000000010, B10000000000000000000011);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10000000000000000000009 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (B10000000000000000000012, B10000000000000000000013);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10000000000000000000010 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B10000000000000000000011 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		B10000000000000000000012 = {isa = XCBuildConfiguration; baseConfigurationReference = B10000000000000000000014; buildSettings = {}; name = Debug; };
+		B10000000000000000000013 = {isa = XCBuildConfiguration; baseConfigurationReference = B10000000000000000000014; buildSettings = {}; name = Release; };
+	};
+	rootObject = B10000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "fragments",
+    "artist": "Bonobo",
+    "title": "Fragments",
+    "year": "2022",
+    "tracks": [
+      {"number": 1, "title": "Polyghost (feat. Miguel Atwood-Ferguson)", "duration": 108},
+      {"number": 2, "title": "Shadows (feat. Jordan Rakei)", "duration": 285},
+      {"number": 3, "title": "Rosewood", "duration": 242},
+      {"number": 4, "title": "Otomo (feat. O'Flynn)", "duration": 371},
+      {"number": 5, "title": "Tides (feat. Jamila Woods)", "duration": 226},
+      {"number": 6, "title": "Elysian", "duration": 182},
+      {"number": 7, "title": "Closer", "duration": 311},
+      {"number": 8, "title": "Age of Phase", "duration": 342},
+      {"number": 9, "title": "From You (feat. Joji)", "duration": 210},
+      {"number": 10, "title": "Counterpart", "duration": 332},
+      {"number": 11, "title": "Sapien", "duration": 243},
+      {"number": 12, "title": "Day by Day (feat. Kadhja Bonet)", "duration": 224}
+    ]
+  },
+  {
+    "id": "migration",
+    "artist": "Bonobo",
+    "title": "Migration",
+    "year": "2017",
+    "tracks": [
+      {"number": 1, "title": "Migration", "duration": 327},
+      {"number": 2, "title": "Break Apart (feat. Rhye)", "duration": 274},
+      {"number": 3, "title": "Outlier", "duration": 475},
+      {"number": 4, "title": "Grains", "duration": 268},
+      {"number": 5, "title": "Second Sun", "duration": 223},
+      {"number": 6, "title": "Surface (feat. Nicole Miglis)", "duration": 251},
+      {"number": 7, "title": "Bambro Koyo Ganda (feat. Innov Gnawa)", "duration": 302},
+      {"number": 8, "title": "Kerala", "duration": 237},
+      {"number": 9, "title": "Ontario", "duration": 232},
+      {"number": 10, "title": "No Reason (feat. Nick Murphy)", "duration": 448},
+      {"number": 11, "title": "7th Sevens", "duration": 307},
+      {"number": 12, "title": "Figures", "duration": 368}
+    ]
+  },
+  {
+    "id": "awake",
+    "artist": "Tycho",
+    "title": "Awake",
+    "year": "2014",
+    "tracks": [
+      {"number": 1, "title": "Awake", "duration": 283},
+      {"number": 2, "title": "Montana", "duration": 326},
+      {"number": 3, "title": "L", "duration": 277},
+      {"number": 4, "title": "Dye", "duration": 317},
+      {"number": 5, "title": "See", "duration": 318},
+      {"number": 6, "title": "Apogee", "duration": 260},
+      {"number": 7, "title": "Spectre", "duration": 226},
+      {"number": 8, "title": "Plains", "duration": 197}
+    ]
+  },
+  {
+    "id": "isles",
+    "artist": "Bicep",
+    "title": "Isles",
+    "year": "2021",
+    "tracks": [
+      {"number": 1, "title": "Atlas", "duration": 348},
+      {"number": 2, "title": "Cazenove", "duration": 262},
+      {"number": 3, "title": "Apricots", "duration": 246},
+      {"number": 4, "title": "Saku (feat. Clara La San)", "duration": 297},
+      {"number": 5, "title": "Lido", "duration": 200},
+      {"number": 6, "title": "X (feat. Clara La San)", "duration": 333},
+      {"number": 7, "title": "Rever (feat. Julia Kent)", "duration": 319},
+      {"number": 8, "title": "Sundial", "duration": 275},
+      {"number": 9, "title": "Fir", "duration": 323},
+      {"number": 10, "title": "Hawk (feat. machìna)", "duration": 359}
+    ]
+  },
+  {
+    "id": "sixteen-oceans",
+    "artist": "Four Tet",
+    "title": "Sixteen Oceans",
+    "year": "2020",
+    "tracks": [
+      {"number": 1, "title": "School", "duration": 242},
+      {"number": 2, "title": "Baby", "duration": 264},
+      {"number": 3, "title": "Harpsichord", "duration": 173},
+      {"number": 4, "title": "Teenage Birdsong", "duration": 205},
+      {"number": 5, "title": "Romantics", "duration": 297},
+      {"number": 6, "title": "Love Salad", "duration": 440},
+      {"number": 7, "title": "Insect Near Piha Beach", "duration": 315},
+      {"number": 8, "title": "Hi Hello", "duration": 48},
+      {"number": 9, "title": "ISTM", "duration": 40},
+      {"number": 10, "title": "Something in the Sadness", "duration": 311},
+      {"number": 11, "title": "1993 Band Practice", "duration": 65},
+      {"number": 12, "title": "Green", "duration": 228},
+      {"number": 13, "title": "Bubbles at Overlook 25th March 2019", "duration": 63},
+      {"number": 14, "title": "4T Recordings", "duration": 197},
+      {"number": 15, "title": "This Is for You", "duration": 125},
+      {"number": 16, "title": "Mama Teaches Sanskrit", "duration": 264}
+    ]
+  },
+  {
+    "id": "cascade",
+    "artist": "Floating Points",
+    "title": "Cascade",
+    "year": "2024",
+    "tracks": [
+      {"number": 1, "title": "Vocoder [Club Mix]", "duration": 451},
+      {"number": 2, "title": "Key103", "duration": 442},
+      {"number": 3, "title": "Birth4000", "duration": 286},
+      {"number": 4, "title": "Del Oro", "duration": 374},
+      {"number": 5, "title": "Fast Forward", "duration": 458},
+      {"number": 6, "title": "Ocotillo", "duration": 523},
+      {"number": 7, "title": "Afflecks Palace", "duration": 398},
+      {"number": 8, "title": "Tilt Shift", "duration": 280},
+      {"number": 9, "title": "Ablaze", "duration": 237}
+    ]
+  },
+  {
+    "id": "all-melody",
+    "artist": "Nils Frahm",
+    "title": "All Melody",
+    "year": "2018",
+    "tracks": [
+      {"number": 1, "title": "The Whole Universe Wants to Be Touched", "duration": 117},
+      {"number": 2, "title": "Sunson", "duration": 550},
+      {"number": 3, "title": "A Place", "duration": 421},
+      {"number": 4, "title": "My Friend the Forest", "duration": 316},
+      {"number": 5, "title": "Human Range", "duration": 419},
+      {"number": 6, "title": "Forever Changeless", "duration": 167},
+      {"number": 7, "title": "All Melody", "duration": 570},
+      {"number": 8, "title": "#2", "duration": 580},
+      {"number": 9, "title": "Momentum", "duration": 320},
+      {"number": 10, "title": "Fundamental Values", "duration": 230},
+      {"number": 11, "title": "Kaleidoscope", "duration": 496},
+      {"number": 12, "title": "Harm Hymn", "duration": 250}
+    ]
+  },
+  {
+    "id": "kingdoms-in-colour",
+    "artist": "Maribou State",
+    "title": "Kingdoms In Colour",
+    "year": "2018",
+    "tracks": [
+      {"number": 1, "title": "Beginner's Luck", "duration": 268},
+      {"number": 2, "title": "Kingdom (feat. North Downs)", "duration": 250},
+      {"number": 3, "title": "Turnmills", "duration": 304},
+      {"number": 4, "title": "Nervous Tics", "duration": 254},
+      {"number": 5, "title": "Glasshouses", "duration": 225},
+      {"number": 6, "title": "Part Time Glory", "duration": 256},
+      {"number": 7, "title": "Feel Good (feat. Khruangbin)", "duration": 267},
+      {"number": 8, "title": "Slow Heat", "duration": 274},
+      {"number": 9, "title": "Vale", "duration": 247},
+      {"number": 10, "title": "Kāma", "duration": 282}
+    ]
+  },
+  {
+    "id": "kiasmos",
+    "artist": "Kiasmos",
+    "title": "Kiasmos",
+    "year": "2014",
+    "tracks": [
+      {"number": 1, "title": "Lit", "duration": 384},
+      {"number": 2, "title": "Held", "duration": 301},
+      {"number": 3, "title": "Looped", "duration": 360},
+      {"number": 4, "title": "Swayed", "duration": 263},
+      {"number": 5, "title": "Thrown", "duration": 539},
+      {"number": 6, "title": "Dragged", "duration": 300},
+      {"number": 7, "title": "Bent", "duration": 345},
+      {"number": 8, "title": "Burnt", "duration": 560}
+    ]
+  },
+  {
+    "id": "immunity",
+    "artist": "Jon Hopkins",
+    "title": "Immunity",
+    "year": "2013",
+    "tracks": [
+      {"number": 1, "title": "We Disappear (Remaster 2023)", "duration": 289},
+      {"number": 2, "title": "Open Eye Signal (Remaster 2023)", "duration": 468},
+      {"number": 3, "title": "Breathe This Air (Remaster 2023)", "duration": 329},
+      {"number": 4, "title": "Collider (Remaster 2023)", "duration": 561},
+      {"number": 5, "title": "Abandon Window (Remaster 2023)", "duration": 297},
+      {"number": 6, "title": "Form by Firelight (Remaster 2023)", "duration": 345},
+      {"number": 7, "title": "Sun Harmonics (Remaster 2023)", "duration": 714},
+      {"number": 8, "title": "Immunity (Remaster 2023)", "duration": 596},
+      {"number": 9, "title": "Immunity (feat King Creosote) [Asleep Version]", "duration": 383},
+      {"number": 10, "title": "Form by Firelight (feat. Raphaelle Standell) [Asleep Version]", "duration": 254},
+      {"number": 11, "title": "Breathe This Air (Asleep Version)", "duration": 193},
+      {"number": 12, "title": "Open Eye Signal (Asleep Version)", "duration": 662},
+      {"number": 13, "title": "Abandon Window (Moderat Remix)", "duration": 415},
+      {"number": 14, "title": "Breathe This Air (feat. Purity Ring)", "duration": 248},
+      {"number": 15, "title": "We Disappear (feat. Lulu James)", "duration": 256},
+      {"number": 16, "title": "Open Eye Signal (George Fitzgerald Remix)", "duration": 338},
+      {"number": 17, "title": "Collider (Pangaea Remix)", "duration": 421}
+    ]
+  },
+  {
+    "id": "con-todo-el-mundo",
+    "artist": "Khruangbin",
+    "title": "Con Todo El Mundo",
+    "year": "2018",
+    "tracks": [
+      {"number": 1, "title": "Cómo Me Quieres", "duration": 225},
+      {"number": 2, "title": "Lady and Man", "duration": 258},
+      {"number": 3, "title": "Maria También", "duration": 190},
+      {"number": 4, "title": "August 10", "duration": 265},
+      {"number": 5, "title": "Cómo Te Quiero", "duration": 242},
+      {"number": 6, "title": "Shades of Man", "duration": 227},
+      {"number": 7, "title": "Evan Finds the Third Room", "duration": 240},
+      {"number": 8, "title": "A Hymn", "duration": 190},
+      {"number": 9, "title": "Rules", "duration": 269},
+      {"number": 10, "title": "Friday Morning", "duration": 410}
+    ]
+  },
+  {
+    "id": "moon-safari",
+    "artist": "Air",
+    "title": "Moon Safari",
+    "year": "1998",
+    "tracks": [
+      {"number": 1, "title": "La Femme d'argent", "duration": 426},
+      {"number": 2, "title": "Sexy Boy", "duration": 298},
+      {"number": 3, "title": "All I Need", "duration": 268},
+      {"number": 4, "title": "Kelly Watch the Stars", "duration": 226},
+      {"number": 5, "title": "Talisman", "duration": 256},
+      {"number": 6, "title": "Remember", "duration": 154},
+      {"number": 7, "title": "You Make It Easy", "duration": 241},
+      {"number": 8, "title": "Ce Matin-Là", "duration": 219},
+      {"number": 9, "title": "New Star In the Sky", "duration": 340},
+      {"number": 10, "title": "Le voyage de Pénélope", "duration": 190}
+    ]
+  }
+]

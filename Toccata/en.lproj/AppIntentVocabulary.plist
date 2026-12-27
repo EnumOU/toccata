@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>IntentPhrases</key>
+    <array>
+        <dict>
+            <key>IntentName</key>
+            <string>INPlayMediaIntent</string>
+            <key>IntentExamples</key>
+            <array>
+                <string>Play music in Toccata</string>
+            </array>
+        </dict>
+        <dict>
+            <key>IntentName</key>
+            <string>INUpdateMediaAffinityIntent</string>
+            <key>IntentExamples</key>
+            <array>
+                <string>I like this song in Toccata</string>
+            </array>
+        </dict>
+        <dict>
+            <key>IntentName</key>
+            <string>INAddMediaIntent</string>
+            <key>IntentExamples</key>
+            <array>
+                <string>Add this song to my Road Trip playlist in Toccata</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>

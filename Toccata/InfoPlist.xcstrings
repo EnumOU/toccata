@@ -1,0 +1,64 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toccata connects to your Jellyfin server to browse and play music on your local network."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toccata verbindet sich mit deinem Jellyfin-Server, um Musik in deinem lokalen Netzwerk zu durchsuchen und abzuspielen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toccata se connecte à votre serveur Jellyfin pour parcourir et lire la musique sur votre réseau local."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toccata ansluter till din Jellyfin-server för att bläddra bland och spela musik i det lokala nätverket."
+          }
+        }
+      }
+    },
+    "NSSiriUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask Siri to play music, favorite songs or add tracks to your Jellyfin playlists."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte Siri, Musik abzuspielen, Titel als Favoriten zu markieren oder Titel zu deinen Jellyfin-Playlists hinzuzufügen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à Siri de lire de la musique, de mettre des morceaux en favoris ou d’ajouter des pistes à vos playlists Jellyfin."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Be Siri spela musik, lägga till låtar i favoriter eller lägga till spår i dina Jellyfin-spellistor."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

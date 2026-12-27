@@ -1,0 +1,27 @@
+TOCCATA_APP_ID = org.example.toccata
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+SWIFT_VERSION = 6.0
+SDKROOT = auto
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator macosx
+TARGETED_DEVICE_FAMILY = 1,2
+SUPPORTS_MACCATALYST = NO
+IPHONEOS_DEPLOYMENT_TARGET = 26.0
+MACOSX_DEPLOYMENT_TARGET = 26.0
+CODE_SIGN_STYLE = Automatic
+GENERATE_INFOPLIST_FILE = YES
+ENABLE_APP_SANDBOX[sdk=macosx*] = YES
+ENABLE_HARDENED_RUNTIME[sdk=macosx*] = YES
+
+// Personal device builds can run without a registered App Group or Siri entitlement.
+TOCCATA_CAPABILITIES = NO
+TOCCATA_CAPABILITIES[sdk=iphonesimulator*] = YES
+// Only enable after the iPhone App ID and profile have CarPlay Audio approval.
+TOCCATA_CARPLAY = NO
+TOCCATA_GROUP_YES = group.$(TOCCATA_APP_ID)
+TOCCATA_GROUP = $(TOCCATA_GROUP_$(TOCCATA_CAPABILITIES))
+TOCCATA_ENTITLEMENTS_YES = Config/$(TARGET_NAME).entitlements
+TOCCATA_ENTITLEMENTS_YES[sdk=macosx*] = Config/ToccataWidget.entitlements
+CODE_SIGN_ENTITLEMENTS = $(TOCCATA_ENTITLEMENTS_$(TOCCATA_CAPABILITIES))
+// Allow a local iOS Debug profile to use the App Group without requesting Siri.
+#include? "Local.xcconfig"
