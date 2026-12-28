@@ -17,11 +17,11 @@ To try the player without a server, choose **Open Local File** on Home while sig
 - Follow synchronized lyrics, tap a line to seek, or use translation on supported devices.
 - Manage downloads and streaming preferences for different network connections.
 
-## Help and feedback
+## Feedback
 
-[Get help](https://enum.ee/support.html?app=toccata) · [Send feedback privately](https://enum.ee/feedback.html?app=toccata) · [Support our work](https://enum.ee/contribute.html)
+[Send feedback privately](https://enum.ee/feedback.html?app=toccata) · [Support our work](https://enum.ee/contribute.html)
 
-You can also send feedback in Settings. Leave out passwords, recovery phrases and other sensitive information.
+You can also choose **Send feedback** in Settings or the Mac Help menu. Leave out passwords, recovery phrases and other sensitive information.
 
 ## Build from source
 

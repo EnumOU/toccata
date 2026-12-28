@@ -11,7 +11,6 @@ enum EnumSupport {
     static let app = "Toccata"
     static let slug = app.lowercased()
     static let address = "support@enum.ee"
-    static let help = URL(string: "https://enum.ee/support.html?app=\(slug)")!
     static let feedback = URL(string: "https://enum.ee/feedback.html?app=\(slug)")!
     static let endpoint = URL(string: "https://feedback.enum.ee/v1/feedback")!
     static var details: String {
@@ -45,27 +44,6 @@ enum EnumSupport {
         guard (response as? HTTPURLResponse)?.statusCode == 202,
               try JSONDecoder().decode([String: Bool].self, from: data)["accepted"] == true
         else { throw URLError(.badServerResponse) }
-    }
-}
-
-struct EnumHelpLinks: View {
-    var body: some View {
-        NavigationLink {
-            Form {
-                #if !os(watchOS)
-                Link("Email us", destination: EnumSupport.mail)
-                Link("Support page", destination: EnumSupport.help)
-                #endif
-                Text(verbatim: EnumSupport.address)
-                    #if !os(watchOS)
-                    .textSelection(.enabled)
-                    #endif
-            }
-            .navigationTitle("Get help")
-        } label: { Label("Get help", systemImage: "questionmark.circle") }
-        NavigationLink {
-            EnumFeedbackForm()
-        } label: { Label("Send feedback", systemImage: "bubble.left") }
     }
 }
 
@@ -200,12 +178,16 @@ struct EnumSupportSections: View {
     #endif
 
     var body: some View {
-        Section("Help & feedback") { EnumHelpLinks() }
-            #if os(iOS)
-            .task {
-                tip = try? await Product.products(for: [Self.productID]).first { $0.type == .consumable }
-            }
-            #endif
+        Section {
+            NavigationLink {
+                EnumFeedbackForm()
+            } label: { Label("Send feedback", systemImage: "bubble.left") }
+        }
+        #if os(iOS)
+        .task {
+            tip = try? await Product.products(for: [Self.productID]).first { $0.type == .consumable }
+        }
+        #endif
         #if os(iOS)
         if let tip {
             Section {

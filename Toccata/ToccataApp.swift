@@ -70,7 +70,6 @@ struct ToccataApp: App {
                 GalleryWindowCommands(music: music)
                 #if os(macOS)
                 CommandGroup(after: .help) {
-                    Link("Get help", destination: EnumSupport.help)
                     Link("Send feedback", destination: EnumSupport.feedback)
                 }
                 if let updater {
