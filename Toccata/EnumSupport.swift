@@ -12,6 +12,7 @@ enum EnumSupport {
     static let slug = app.lowercased()
     static let address = "support@enum.ee"
     static let help = URL(string: "https://enum.ee/support.html?app=\(slug)")!
+    static let feedback = URL(string: "https://enum.ee/feedback.html?app=\(slug)")!
     static let endpoint = URL(string: "https://feedback.enum.ee/v1/feedback")!
     static var details: String {
         #if os(watchOS)
