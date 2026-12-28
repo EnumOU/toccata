@@ -102,10 +102,11 @@ final class SystemLibraryBackgroundRefreshScheduler: LibraryBackgroundRefreshSch
         self.refreshHandler = handler
         #if os(iOS)
         guard !hasRegisteredSystemTask else { return }
+        // The system invokes this callback off the main actor when the queue is nil.
         hasRegisteredSystemTask = BGTaskScheduler.shared.register(
             forTaskWithIdentifier: Self.taskIdentifier,
             using: nil
-        ) { task in
+        ) { @Sendable task in
             guard let refreshTask = task as? BGAppRefreshTask else {
                 task.setTaskCompleted(success: false)
                 return
