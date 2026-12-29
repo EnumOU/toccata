@@ -396,7 +396,6 @@ struct SearchView: View {
         let current = activeResult
         let selectedScope = scopeBinding.wrappedValue
         let effectiveScope = populatedScopes.contains(selectedScope) ? selectedScope : .all
-        let hasResults = !current.isEmpty
         let isAccessible = dynamicTypeSize.isAccessibilitySize
 
         List {
@@ -532,11 +531,6 @@ struct SearchView: View {
                         }
                     }
                 }
-
-                if !hasResults && completedKey == key {
-                    ContentUnavailableView.search(text: query)
-                        .listRowSeparator(.hidden)
-                }
             }
         }
         .listStyle(.plain)
@@ -551,8 +545,12 @@ struct SearchView: View {
                     systemImage: "magnifyingglass",
                     description: Text("Search artists, albums, songs, genres, playlists, and collections — even offline.")
                 )
-            } else if !term.isEmpty && completedKey != key {
-                ProgressView("Searching library…")
+            } else if !term.isEmpty {
+                if completedKey != key {
+                    ProgressView("Searching library…")
+                } else if current.isEmpty {
+                    ContentUnavailableView.search(text: term)
+                }
             }
         }
         .task(id: key.query.isEmpty ? nil : key.revision) {

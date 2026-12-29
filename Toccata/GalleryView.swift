@@ -1,5 +1,8 @@
 import SwiftUI
 import ToccataCore
+#if os(macOS)
+import AppKit
+#endif
 
 typealias Destination = GallerySection
 
@@ -314,6 +317,7 @@ struct GalleryView: View {
                 placement: .toolbar,
                 prompt: "Artists, albums, songs, genres, playlists"
             )
+            .background(SearchToolbarStyle())
             #else
             .searchable(
                 text: windowSession.searchQueryBinding,
@@ -395,6 +399,21 @@ struct GalleryView: View {
         }
     }
 }
+
+#if os(macOS)
+private struct SearchToolbarStyle: NSViewRepresentable {
+    func makeNSView(context: Context) -> NSView { NSView() }
+
+    func updateNSView(_ view: NSView, context: Context) {
+        // SwiftUI installs the native search item after updating the detail view.
+        DispatchQueue.main.async { [weak view] in
+            for case let item as NSSearchToolbarItem in view?.window?.toolbar?.items ?? [] {
+                item.searchField.focusRingType = .none
+            }
+        }
+    }
+}
+#endif
 
 private struct GalleryNavigationDestinationsModifier: ViewModifier {
     @Environment(MusicModel.self) private var music
